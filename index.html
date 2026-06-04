@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Chrome App</title>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div id="weather">
+      <span>Loading weather...</span>
+    </div>
+
+    <main class="app">
+      <h1 id="clock">00:00:00</h1>
+
+      <form id="login-form">
+        <input
+          required
+          maxlength="15"
+          type="text"
+          placeholder="What is your name?"
+        />
+        <button>Log In</button>
+      </form>
+
+      <h2 id="greeting" class="hidden"></h2>
+
+      <form id="todo-form" class="hidden">
+        <input
+          required
+          type="text"
+          placeholder="Write a todo and press Enter"
+        />
+      </form>
+
+      <ul id="todo-list" class="hidden"></ul>
+
+      <div id="quote">
+        <span></span>
+        <span></span>
+      </div>
+    </main>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
